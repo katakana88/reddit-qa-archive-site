@@ -1,0 +1,260 @@
+Multidimensional Body-Complex (6): 18 Human body Regulations ---- (Part 2)
+2024-09-28 · r/EscapeReincarnation · by Lower-Lingonberry-40
+
+Previous post: [Multidimensional Body-Complex Structure (6): 18 Human Body Regulations (Part 1)](https://www.reddit.com/r/EscapeReincarnation/comments/1fp8gk1/multidimensional_bodycomplex_6_18_human_body/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
+\----
+
+# Multidimensional Body-Complex (6): 18 Human body Regulations (Part 2)
+
+# 
+
+
+
+**11) Trigger Module Mechanism**
+
+ 
+
+**\*Trigger Module Mechanism:**
+
+Modules have a trigger management mechanism, and all modules have trigger values. When incoming information reaches the trigger value, the module will start operating. The overall system manages these trigger values for each module. The native system is orderly, with high coordination among the various modules.
+
+ 
+
+T-Group modifies the system’s trigger values so that the modules do not activate at the optimal times, ultimately reducing the overall operating efficiency.
+
+Each module has a different trigger value (main modules in the SoC profile).
+
+T-Group adjusts these values, either increasing or decreasing them, to make the triggering occur earlier or later.
+
+https://preview.redd.it/4wr5yyewezqd1.jpg?width=500&format=pjpg&auto=webp&s=00fd5e1a88e454ee030525f67437fabc67885956
+
+**\*Trigger Efficiency Limitation Threshold:**
+
+* Human average: 2-5 times (decrease factor), inverse value.
+* If too high, it may cause the module's operation to become chaotic, putting the individual in a state of significant setback, which is easily detected.
+* If too low, it lacks effective control.
+
+ 
+
+**\*Sample Data from Tests:**
+
+* Test Subject 2: 1.5 (reduced by 1.5 times)
+* Test Subject 3: 2.1
+* Test Subject 1: 0.7
+* Test Subject 4: 2
+* Test Subject 5: 2
+* Test Subject 6: 2.1
+* Test Subject 7: 2.1
+* Test Subject 16: 2
+
+ 
+
+**12) Hybrid Module Mechanism**
+
+ 
+
+**\*Hybrid Module Mechanism:**
+
+This involves mixing the interference mechanisms mentioned above to optimize control, ensuring that various control methods are in their best states. It interferes with the final output of the information after it has been organized and integrated.
+
+**- Includes Two Programs:**
+
+(1). Effective management of the control mechanisms in the above rules.
+
+(2). Interference with the final output of the organized and integrated information.
+
+ 
+
+T-Group has different departments responsible for the specific regulation of different module values. Department heads oversee macro-control of the overall values.
+
+ 
+
+This is related to the “5th Management Regulation: Reverse Development Threshold”, sharing the same thresholds.
+
+(1). Natural State (pure natural, non-optimized): Set to a relative base value of 1 or 0, relative to the individual's natural value, denoted as x.
+
+(2). Optimal Normal State (in the best interest of the individual): +7.5x, representing the potential development space.
+
+(3). Optimal Managed State (in the best interest of T-Group): -9x, representing the compressible space.
+
+https://preview.redd.it/oen80o8yezqd1.jpg?width=500&format=pjpg&auto=webp&s=3a9f1a21c4fe88239a2a095181097ea548c755bb
+
+**\*Threshold:**
+
+* Human average measurable range: +7.5x to -9x. Focuses primarily on controlling negative values.
+
+ 
+
+**\*Sample Data from Tests:**
+
+* Test Subject 2: +3x (range: +5x to -17x)
+* Test Subject 3: -2x (range: +7x to -10x)
+* Test Subject 1: +1.5x (range: +3x to -25x)
+* Test Subject 4: -1x to -2x (range: +7.5x to -11x)
+* Test Subject 5: -1.2x to -1.5x (range: +7x to -9x)
+* Test Subject 6: -0.8x to -1x (range: +8x to -12x)
+* Test Subject 7: -2x (range: +8x to -9x)
+* Test Subject 16: -0.5x (range: +6x to -12x)
+
+ 
+
+**13) Anti-Module AI Auto-Upgrade Mechanism**
+
+ 
+
+**\*Module AI Auto-Upgrade Mechanism:**
+
+The AI system of the native module in human robotic body will automatically upgrade in a natural state. In other words, when foreign information is detected to interfere with or manipulate the module, the module will automatically learn and upgrade itself.
+
+ 
+
+**\*Anti-Module AI Auto-Upgrade:**
+
+T-Group interferes with this mechanism to prevent modules from upgrading during interaction (preventing the human robotic body from automatic learning and upgrading).
+
+The interference method involves controlling the threshold range through the **Threshold Control Center** to prevent the module from being activated by the threshold, thus preventing automatic upgrades. This control ensures that the upgrade function remains dormant, keeping the module in a robot-like state.
+
+https://preview.redd.it/d0pg0au0fzqd1.jpg?width=300&format=pjpg&auto=webp&s=46c2472c0a51e6d346f9eb81d987dde63ab068ff
+
+**\*Threshold:**
+
+Comprehensive value, with more emphasis on management mechanisms. Linked to the “5th Management Regulation - Reverse Development Threshold”, and is more comprehensive than Rule 12, including positive values.
+
+If an individual shows signs of awakening, the positive value will be adjusted to put the individual in a pseudo-enhanced state.
+
+For example: Test Subject 3’s pseudo-positive state and pseudo-enhancement status, where the comprehensive SoC value does not improve, making it difficult for the individual to identify this fake enhancement.
+
+ 
+
+**- Two Key Focuses for Comprehensive Thresholds:**
+
+(1). Regulation 5: Mainly involves an irreversible threshold range.
+
+(2). Rule 13: Mainly aims to prevent the activation of the module’s auto-upgrade ability.
+
+\- Human average: ±4x.
+
+The average value for the activated threshold range, along with other comprehensive factors, requires different departments of T-Group to separately control other factors.
+
+ 
+
+**\*Sample Data from Tests:**
+
+* Test Subject 2: +3x/±2.8x
+* Test Subject 3: -2x/±5.8x (pseudo-enhanced state)
+* Test Subject 1: +1.5x to +2x/±1.7x (old value, no latest value; data for this subject in the T-Group’s database has not been updated for a long time due to being breached by the subject, and unable to find a threshold range to update).
+* Test Subject 4: -1x to -2x/±6x
+* Test Subject 5: -1.2x to -1.5x/±5.5x
+* Test Subject 6: -0.8x to -1x/±5x
+* Test Subject 7: -2x/±6x
+* Test Subject 16: -0.5x/±5x
+
+ 
+
+*\*Note:*
+
+*The above values are just averages and comprehensive values.*
+
+ 
+
+**\*Individual Actual Situations:**
+
+Individuals may have specific strengths and values in certain areas that can break through the limitations of the average and comprehensive values, triggering the automatic learning and upgrade mechanism.
+
+Therefore, paying attention to enhancing one’s strengths and using them to overcome weaknesses is also an effective awakening strategy.
+
+ 
+
+ 
+
+# Appendix: Earth Human Body Rules Committee
+
+ 
+
+**a). What is the “Earth Human Body Rules Committee?**
+
+ 
+
+Full name: “Earth Branch of the Vehicle Particle Module Rules Research Committee”.
+
+ 
+
+\- (1) “**Vehicle Particle Module Rules Research Committee**”:
+
+This is an organization that studies and manages the interactivity of game vehicle modules. “Game vehicle”, referred to by humans as “body”, is a type of robot.
+
+**- Research and management scope**: All hypnotic planets (including those operated by T-Group, S-Group, etc.).
+
+This is a large research organization with a core committee of 12 members and more than 10,000 employees distributed across different **hypnotic planets**. Members include various types of beings, such as humanoids, reptiles, etc.
+
+ 
+
+\- (2) **“Earth Human Body Rules Committee”:**
+
+This is the Earth branch of the “Vehicle Particle Module Rules Research Committee”. The “game vehicle” of Earth human is referred to as the “multi-dimensional body-complex” by Homo sapient.
+
+ 
+
+**b). History of the “Vehicle Module Rules Research Committee”**
+
+ 
+
+It originated as a separate entity from the “**SoC Research and Management Committee**” (an independent research organization not affiliated with T-Group).
+
+It started on a smaller scale but has grown through several changes and developments into a dedicated and sizable system closely tied to SoC research. Most of its technical personnel come from T-Group staff and related star alliances.
+
+ 
+
+**c). History of the “SoC Research and Management Committee”**
+
+ 
+
+Initially, it was an independent technical organization specializing in studying SoC with a small number of members.
+
+After the emergence of 1-Group, resources were combined.
+
+Subsequently, the organization’s main focus became the development and management projects of hypnotic planets, which account for 80% of its business, primarily researching “**consciousness limitation**” technology.
+
+Other non-hypnotic fields projects account for approximately 20% of its business, focusing mainly on “**consciousness expansion**” technology.
+
+ 
+
+**d). Composition of the “Earth Human Body Rules Committee”**
+
+ 
+
+The “Earth Human Body Rules Committee” consists of fewer than 2,000 employees, with a core committee of 9 members. It is relatively low-key, does not make its presence known publicly, and is a highly secretive organization.
+
+The committee primarily focuses on research, mainly on projects assigned by T-Group, but it maintains a high level of independence.
+
+**- Management model:**
+
+Core members operate on a rotational basis, with the committee chair elected by the committee. The general members remain relatively fixed, similar to the management model of T-Group. The SoC of core members is generally above 9.
+
+T-Group does not heavily manage this committee, mainly sending project managers to assign projects.
+
+Project managers from T-Group and the committee chair jointly lead projects, while the other 8 members are relatively free and independent, often engaging in their preferred research and occasionally collaborating with other organizations.
+
+T-Group’s strategy for interfering with the SoC of hypnotic planets is primarily based on and informed by the technologies provided by this committee.
+
+ 
+
+*\*Note 1: All testing data in this document is from 2019.*  
+
+*\*Note 2: For some test subjects, the SoC values assessed in the same year can be cross-referenced with the document published by YWS "SoC AssessPoints: Sample Testing Data 20190317".*
+
+*----*
+
+*Next post:* [What is SoC (Spectrum of Consciousness) - The Only Loophole of The Hypnotic Reincarnation System)](https://www.reddit.com/r/EscapeReincarnation/comments/1fp966l/what_is_soc_spectrum_of_consciousness_the_only/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
+--- comments ---
+
+Lower-Lingonberry-40:
+The most fundamental principle of the hypnosis system is the "**Principle of Not Being Detected**".  These regulations are designed for keeping the hypnosis system unnoticed and undetected by humans.
+
+  
+This is Part 2 of:  
+[https://www.reddit.com/r/EscapeReincarnation/comments/1fp8gk1/multidimensional\_bodycomplex\_6\_18\_human\_body/?utm\_source=share&utm\_medium=web3x&utm\_name=web3xcss&utm\_term=1&utm\_content=share\_button](https://www.reddit.com/r/EscapeReincarnation/comments/1fp8gk1/multidimensional_bodycomplex_6_18_human_body/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
+Source: https://www.reddit.com/r/EscapeReincarnation/comments/1fp8omu/multidimensional_bodycomplex_6_18_human_body/lp8nl00/?context=3

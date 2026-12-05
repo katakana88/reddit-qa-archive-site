@@ -5,6 +5,15 @@ A spherical ripple colliding inside of a cube.
 
 --- comments ---
 
+Lower-Lingonberry-40:
+When a right point is rippled, it could change the entire cube.
+
+This is how to break the tube of hypnotic reincarnation a.k.a prison planet matrix.
+
+Source: https://www.reddit.com/r/escapeprisonplanet/comments/1oodc5w/a_spherical_ripple_colliding_inside_of_a_cube/nn35weg/?context=3
+
+--- comments ---
+
 [deleted]:
 I don't really see what this has to do with this subreddit. Usually people at least provide text below the image/video to tie it into the concepts discussed here.
 
