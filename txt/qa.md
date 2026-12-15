@@ -1,3 +1,19 @@
+Q: Kannst du den bitte verlinken?
+Ich bin neu hier und habe noch nicht so recht den Überblick. Aber so ganz spontan ergibt das für mich keinen Sinn. Ein gefälschter Ausweis mag dir zwar den Eintritt ermöglichen, aber in einem komplett und total überwachten System kannst du diese Tarnung nicht dauerhaft aufrechterhalten.
+Wir werden doch alle permanent dauerhaft gescannt, kontrolliert und überwacht. Des Weiteren ist der Körper ein Matrix-Produkt und direkt mit den Schnittstellen der Matrix…
+A: Here are two links of my comments:  
+1) [https://www.reddit.com/r/EscapingPrisonPlanet/s/TKj3rFWZvu](https://www.reddit.com/r/EscapingPrisonPlanet/s/TKj3rFWZvu)  
+2) [https://www.reddit.com/r/EscapingPrisonPlanet/s/aQuFyoaBDy](https://www.reddit.com/r/EscapingPrisonPlanet/s/aQuFyoaBDy)
+There are few ways to evade the scanners;  
+1) Your SoC is (higher) wider than the scanner's scanning spectrum range.   
+2) You encode a fake soul-ID very well to cheat the sanners because the scanners are not flawless, just like any technology, nothing is perfect or flawless.  
+3) You don't need (and nearly impossible) to maintain that cover permanently, they would evetually find out about it sooner or later. But once you are in, then you are in, they wouldn't kick you out. Instead, they would study on you and find out how you have cheated the system and invite you to a party to thank you just because you have helped them to find a bug in the system. They would research on how to fix that bug.
+Yes, I'm here to rescue people and have some fun playing the game :-)
+
+Q: Ich habe eine logische Frage für einen Widerspruch, den ich nicht dekodieren kann. Wenn dies ein Gefängnisplanet ist, warum lassen sie dann zu, dass externe Besucher kommen, um den Menschen zu helfen? Wenn du sagst, dass du mit dem Ziel hier bist, rauszufinden, wie man den Planeten verlässt, dann ergibt das keinen Sinn.
+Warum sollten dich diese Wesen hier inkanieren lassen? Wer holt sich denn freiwillig Systemsprenger in seine geschlossene Zelle? Das klingt alles eher nach einer…
+A: I used a fake ID to entered the system, as I explained earlier in another post.
+
 Q: Some of the clouds you see every day might actually be UFOs.
 A: Almost everyday.
 
