@@ -1,3 +1,7 @@
+Q: What is the meaning of everything with or without reincarnation? Think life as a way to live and experience new things cuz really there is not anything much other than life and experiencing
+A: Without reincarnation, you can experience unlimited worlds.  
+With reincarnation, you are limited to experience one single world.
+
 Q: Kannst du den bitte verlinken?
 Ich bin neu hier und habe noch nicht so recht den Überblick. Aber so ganz spontan ergibt das für mich keinen Sinn. Ein gefälschter Ausweis mag dir zwar den Eintritt ermöglichen, aber in einem komplett und total überwachten System kannst du diese Tarnung nicht dauerhaft aufrechterhalten.
 Wir werden doch alle permanent dauerhaft gescannt, kontrolliert und überwacht. Des Weiteren ist der Körper ein Matrix-Produkt und direkt mit den Schnittstellen der Matrix…
